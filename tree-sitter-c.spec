@@ -16,6 +16,7 @@ Summary:    Tree-sitter C parser library
 URL:        https://github.com/tree-sitter/tree-sitter-c
 License:    MIT 
 Group:      System/Libraries/C_C++
+BuildRequires: make
 
 %description 
 tree-sitter C parser library README and LICENSE

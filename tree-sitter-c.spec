@@ -9,7 +9,7 @@
 %define		staticname	%{libname}-static
 
 Name:       tree-sitter-c 
-Version:    0.24.1 
+Version:    0.24.2 
 Release:    1
 SOURCE0:    https://github.com/tree-sitter/tree-sitter-c/archive/v%{version}/%{name_nolib}-%{version}.tar.gz
 Summary:    Tree-sitter C parser library   
@@ -93,6 +93,10 @@ done
 %files 
 %license  LICENSE*
 %doc README*
+%dir %{_datadir}/tree-sitter
+%dir %{_datadir}/tree-sitter/queries
+%dir %{_datadir}/tree-sitter/queries/%{tslanguage}
+%{_datadir}/tree-sitter/queries/%{tslanguage}/*.scm
 
 # ───────────────────────────────────────────────────────────────────────────── #
 
